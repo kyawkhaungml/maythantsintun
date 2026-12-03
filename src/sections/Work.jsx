@@ -93,7 +93,7 @@ export default function Work() {
                 <h3 className="film-card__title">{film.title}</h3>
                 <p className="film-card__role">{film.role}</p>
                 <p className="film-card__logline">{film.logline}</p>
-                {film.link && (
+                {film.link ? (
                   <a
                     href={film.link}
                     target="_blank"
@@ -102,6 +102,8 @@ export default function Work() {
                   >
                     Watch
                   </a>
+                ) : (
+                  <span className="film-card__link-btn">Watch</span>
                 )}
               </div>
             </article>
