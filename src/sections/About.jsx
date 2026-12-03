@@ -22,9 +22,7 @@ export default function About() {
             In 2026, she directed a few short films while continuing to develop her creative voice through screenwriting and visual storytelling.
           </p>
           <p className="about__bio">
-            She works at Columbia University Information Technology as an Assistant Service Technician and will intern at Sony Music as an Archives Intern.
-            Beyond film, she is also a Burmese professional traditional dancer who began training at age 11, and has an experience as a restaurant assistant manager.
-            Outside of work and school, she enjoys running, music, and movies.
+            She works at Columbia University Information Technology as an Assistant Service Technician and completed an internship at Sony Music Entertainment in Marketing and Archives. Beyond film, she is also a Burmese professional traditional dancer who began training at age 11, and has an experience as a restaurant assistant manager. Outside of work and school, she enjoys running, music, and movies.
           </p>
           <div className="about__disciplines">
             <span>Directing</span>

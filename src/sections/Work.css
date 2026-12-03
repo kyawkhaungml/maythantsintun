@@ -114,6 +114,7 @@
   text-transform: uppercase;
   color: var(--text-secondary);
   margin-bottom: 14px;
+  white-space: pre-line;
 }
 
 .film-card__logline {

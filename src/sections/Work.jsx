@@ -3,6 +3,15 @@ import './Work.css'
 
 const films = [
   {
+    title: 'The Walrus TV Series',
+    year: '2026',
+    role: 'Director · Writer · Editor (Episode 2)\nDirector of Photography (Episode 3 and 4)',
+    logline: 'The Walrus is a four-episode comedy, drama, and mystery web series following three new hires whose AI-like supervisor and a mysterious forbidden door lead them to uncover a corporate corruption scheme. The series explores career anxiety, corporate culture, and the growing influence of artificial intelligence in the workplace.',
+    gradient: 'linear-gradient(160deg, #0d1b2a, #2c1810)',
+    image: '/images/films/the-walrus.jpg',
+    link: '',
+  },
+  {
     title: 'Bond',
     year: '2026',
     role: 'Director · Writer · Editor',
@@ -11,6 +20,15 @@ const films = [
     image: '/images/films/bond.jpg',
     imagePosition: '65% center',
     link: 'https://drive.google.com/file/d/1s1ni3ZLkemFfhphaBM55yrzGF5_pUdDH/view',
+  },
+  {
+    title: 'Office Hours',
+    year: '2026',
+    role: 'Assistant Camera',
+    logline: 'Office Hours is a psychological horror and drama short film following a college student who discovers that her professor has been replaced by an uncanny look-alike. Inspired by real campus events, the film uses surrealism and horror to explore institutional power, academic censorship, and the consequences of speaking out.',
+    gradient: 'linear-gradient(160deg, #0d1b2a, #2c1810)',
+    image: '/images/films/office-hours.jpg',
+    link: '',
   },
   {
     title: 'In Theory',
@@ -75,14 +93,16 @@ export default function Work() {
                 <h3 className="film-card__title">{film.title}</h3>
                 <p className="film-card__role">{film.role}</p>
                 <p className="film-card__logline">{film.logline}</p>
-                <a
-                  href={film.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="film-card__link-btn"
-                >
-                  Watch
-                </a>
+                {film.link && (
+                  <a
+                    href={film.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="film-card__link-btn"
+                  >
+                    Watch
+                  </a>
+                )}
               </div>
             </article>
           ))}
